@@ -1,16 +1,15 @@
 import React from 'react'
+import './Logo.css'
 
 const Logo = () => {
   return (
-    <div>
-      <a href="#" className='logo'>
+    <a href='#' className='logo'>
         <span className='mark' aria-hidden="true">
-          <span/>
-          <span/>
+            <span/>
+            <span/>
         </span>
         HANGYEOL
-      </a>
-    </div>
+    </a>
   )
 }
 
