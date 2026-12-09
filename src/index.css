@@ -56,3 +56,15 @@ body {
 .section.gray {
   background: var(--gray-bg);
 }
+
+.header .gnb,
+main,
+.footer {
+  transition: opacity 0.25s ease;
+}
+
+html.lang-fade .header .gnb,
+html.lang-fade main,
+html.lang-fade .footer {
+  opacity: 0;
+}
