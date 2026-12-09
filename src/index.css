@@ -43,8 +43,10 @@ body {
 
 /* 2) 공통 */
 .inner {
+  position: relative;
   width: 100%;
   max-width: var(--inner);
+  height: 100%;
   margin: 0 auto;
   padding: 0 20px;
 }
