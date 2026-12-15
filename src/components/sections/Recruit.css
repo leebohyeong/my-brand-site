@@ -1,0 +1,52 @@
+.recruit {
+  position: relative;
+  height: 460px;
+  background: url("./images/cta-bg.svg") no-repeat center/cover;
+  color: #fff;
+}
+
+.recruit::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  /* background-color: linear-gradient(
+    180deg,
+    rgba(16, 19, 28, 1) 0%,
+    rgba(42, 51, 80, 1) 100%
+  ); */
+}
+
+.recruit .inner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: auto;
+}
+
+.recruit .inner h2 {
+  font-size: 46px;
+  font-weight: bold;
+}
+
+.recruit .inner p {
+  padding-top: 19px;
+  font-size: 18px;
+}
+
+.recruit .buttons {
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  gap: 32px;
+  margin-top: 50px;
+}
+
+.recruit .buttons .white {
+  background-color: #fff;
+  color: #000;
+}

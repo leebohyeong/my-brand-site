@@ -1,0 +1,103 @@
+.projects .btn.sm {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.projects .row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+
+.projects .row.reverse .photo {
+  order: 2;
+}
+
+.projects .photo {
+  overflow: hidden;
+  position: relative;
+  height: 470px;
+}
+
+.projects .photo img {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  transition: transform 0.3s;
+}
+
+.projects .photo:hover img {
+  transform: scale(1.05);
+}
+
+.projects .photo .photo-text {
+  opacity: 0;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 40px 40px 20px;
+  background-color: rgba(19, 24, 37, 0.78);
+  z-index: 10;
+  color: #fff;
+  transition: opacity 0.1s;
+}
+
+.projects .photo .photo-text p,
+.projects .photo .photo-text small {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: transform 0.3s;
+}
+
+.projects .photo .photo-text p {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.projects .photo .photo-text small {
+  display: block;
+  padding-top: 8px;
+  font-size: 14px;
+}
+
+.projects .photo:hover .photo-text {
+  opacity: 1;
+}
+
+.projects .photo:hover .photo-text p,
+.projects .photo:hover .photo-text small {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.projects .desc {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  padding: 0 50px;
+}
+
+.projects .desc h3 {
+  font-size: 35px;
+  font-weight: bold;
+  letter-spacing: -0.25px;
+  line-height: 1.2;
+}
+
+.projects .desc p {
+  font-size: 23px;
+  line-height: 1.5;
+  letter-spacing: -0.25px;
+}
+
+.projects .desc a {
+  display: block;
+  width: 170px;
+  height: 54px;
+  padding: 0;
+  align-content: center;
+  text-align: center;
+}

@@ -190,3 +190,11 @@ html.lang-fade .footer {
 .btn.sm::before {
   display: none;
 }
+
+.btn.line:hover {
+  color: #111;
+}
+.btn.line::before,
+.btn.line:hover::before {
+  background-color: #fff;
+}
