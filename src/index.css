@@ -125,6 +125,7 @@ html.lang-fade .footer {
 .btn {
   position: relative;
   isolation: isolate;
+  width: 196px;
   /* ::before(z-index:-1)를 버튼 안에만 깔리게 */
   overflow: hidden;
   /* 버튼 밖으로 나간 원은 잘라냄 */
@@ -132,7 +133,7 @@ html.lang-fade .footer {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 14px 44px;
+  padding: 17px 0;
   border: 1px solid currentColor;
   border-radius: 56px;
   color: inherit;
@@ -167,13 +168,23 @@ html.lang-fade .footer {
 }
 
 /* 어두운 배경용 : 흰 테두리 → 흰 원, 글자는 검정 */
-.btn.white::before {
+.btn.white {
+  background: transparent;
+  color: #111;
+  border-color: #fff;
+}
+
+.btn.white:before {
   background: #fff;
+  transform: translate(-50%, -50%) scale(1);
 }
 
 .btn.white:hover {
-  color: #111;
+  color: #fff;
   border-color: #fff;
+}
+.btn.white:hover::before {
+  transform: translate(-50%, -50%) scale(0);
 }
 .btn.sm {
   border: none;
@@ -183,6 +194,7 @@ html.lang-fade .footer {
   padding: 5px 10px;
   font-weight: bold;
   cursor: pointer;
+  width: auto;
 }
 .btn.sm:hover {
   color: inherit;
@@ -190,7 +202,6 @@ html.lang-fade .footer {
 .btn.sm::before {
   display: none;
 }
-
 .btn.line:hover {
   color: #111;
 }
