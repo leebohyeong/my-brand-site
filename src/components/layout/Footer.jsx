@@ -9,8 +9,8 @@ const menuIds = [
   "about",
   "sustain",
   "projects",
+  "recruit",
   "news",
-  "contact",
 ];
 
 const Footer = () => {
