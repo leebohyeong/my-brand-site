@@ -2,15 +2,7 @@ import React, { useEffect, useRef, useState } from "react";
 import Logo from "../common/Logo";
 import { useTranslation } from "react-i18next";
 import "./Header.css";
-const menuIds = [
-  "about",
-  "business",
-  "about",
-  "sustain",
-  "projects",
-  "recruit",
-  "news",
-];
+const menuIds = ["about", "business", "sustain", "projects", "recruit", "news"];
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
