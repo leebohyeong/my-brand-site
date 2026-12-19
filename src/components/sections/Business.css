@@ -10,6 +10,7 @@
   height: 540px;
   gap: 12px;
 }
+
 .business .cards li {
   flex: 1;
   overflow: hidden;
@@ -18,9 +19,11 @@
   cursor: pointer;
   transition: flex 0.5s;
 }
+
 .business .cards li.active {
   flex: 3;
 }
+
 .business .cards li img {
   width: 100%;
   height: 100%;
@@ -32,17 +35,31 @@
   left: 28px;
   bottom: 28px;
 }
+
+.business .cards .text p:first-child {
+  font-size: 13px;
+  margin-bottom: 5px;
+  opacity: 0.8;
+}
+
+.business .cards .text h3 {
+  font-size: 26px;
+}
+
 .business .cards .desc {
   white-space: nowrap;
   max-height: 0;
   opacity: 0;
   transition:
     opacity 0.4s,
-    max-height 0.4s;
+    max-height 0.4s,
+    padding 0.4s;
+  font-size: 16px;
 }
 
 .business .cards li.active .desc {
-  max-height: 30px;
   opacity: 1;
+  max-height: 30px;
+  padding-top: 15px;
   transition-delay: 0.2s;
 }
