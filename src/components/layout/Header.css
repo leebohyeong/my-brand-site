@@ -82,8 +82,16 @@
 .header.scrolled {
   background-color: #fff;
   border-bottom-color: #dcdcdc;
+  backdrop-filter: blue(5px);
   color: #1a1a1a;
 }
+
+.header.scrolled .gnb li a::before,
+.header.scrolled .gnb li:hover a::before,
+.header.scrolled .gnb li.active a::before {
+  background-color: var(--point);
+}
+
 .header.scrolled .logo {
   color: #1a1a1a;
   transform: scale(0.85);
