@@ -11,6 +11,7 @@
 }
 
 .footer .logo {
+  opacity: 0.5;
   color: #fff;
 }
 
@@ -114,10 +115,10 @@
   height: 50px;
   z-index: 10;
   border: 2px solid #161616;
-  border-radius: 48px;
-  background-color: #fff;
-  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.5);
-  color: #161616;
+  border-radius: 50%;
+  background-color: var(--point);
+  box-shadow: 0 0 5px #00000025;
+  color: #fff;
   font-size: 14px;
 }
 
