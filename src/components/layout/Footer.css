@@ -118,10 +118,15 @@
   border-radius: 50%;
   background-color: var(--point);
   box-shadow: 0 0 5px #00000025;
+  transition:
+    transform 0.3s,
+    opacity 0.3s;
+  transform: translateY(10px);
   color: #fff;
   font-size: 14px;
 }
 
 .top-btn.show {
   opacity: 1;
+  transform: translateY(0px);
 }
