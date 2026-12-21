@@ -38,7 +38,6 @@ const Header = () => {
     const onKeyDown = (e) => {
       if (e.key === "Escape") setIsOpen(false);
     };
-
     const onResize = () => {
       if (window.innerWidth > 1024) setIsOpen(false);
     };
