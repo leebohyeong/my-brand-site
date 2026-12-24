@@ -1,52 +1,60 @@
 .recruit {
-  position: relative;
-  height: 460px;
-  background: url("./images/cta-bg.svg") no-repeat center/cover;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url(/images/cta-bg.svg) center / cover;
   color: #fff;
+  text-align: center;
+  height: 460px;
 }
 
-.recruit::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background-color: rgba(0, 0, 0, 0.5);
-  /* background-color: linear-gradient(
-    180deg,
-    rgba(16, 19, 28, 1) 0%,
-    rgba(42, 51, 80, 1) 100%
-  ); */
+.recruit h2 {
+  font-size: 44px;
+  line-height: 1.25;
 }
 
-.recruit .inner {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  height: auto;
-}
-
-.recruit .inner h2 {
-  font-size: 46px;
-  font-weight: bold;
-}
-
-.recruit .inner p {
-  padding-top: 19px;
+.recruit p {
+  margin-top: 18px;
   font-size: 18px;
+  opacity: 0.9;
 }
 
 .recruit .buttons {
   display: flex;
-  text-align: center;
   justify-content: center;
   gap: 32px;
   margin-top: 50px;
 }
 
-.recruit .buttons .white {
-  background-color: #fff;
-  color: #000;
+@media (max-width: 1024px) {
+  .recruit {
+    height: 420px;
+  }
+
+  .recruit .inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .recruit h2 {
+    font-size: 36px;
+    line-height: 1.3;
+  }
+}
+
+@media (max-width: 767px) {
+  .recruit {
+    height: 518px;
+  }
+
+  .recruit h2 {
+    font-size: 28px;
+    line-height: 1.35;
+  }
+
+  .recruit .buttons {
+    gap: 10px;
+    margin-top: 20px;
+  }
 }

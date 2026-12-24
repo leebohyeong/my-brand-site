@@ -115,8 +115,15 @@
 
   .sustain .slider {
     height: 420px;
+    cursor: grab;
+    touch-action: pan-y;
+    /* 휴대폰에서 옆으로 밀기 */
+    user-select: none;
+    /* 글자 선택 막기 */
   }
-
+  .sustain .slider:active {
+    cursor: grabbing;
+  }
   .sustain .slider li {
     width: 560px;
     margin-left: -280px;
@@ -238,6 +245,7 @@
     justify-content: center;
     gap: 20px;
   }
+
   .sustain .slider .nav {
     position: static;
     transform: none;
@@ -245,10 +253,12 @@
     height: 32px;
     font-size: 12px;
   }
+
   .sustain .pagination {
     position: static;
     transform: translateX(0);
   }
+
   .sustain .slider .nav.next {
     order: 3;
   }

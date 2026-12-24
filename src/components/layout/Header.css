@@ -40,12 +40,11 @@
   content: "";
   display: block;
   position: absolute;
-  left: 20px;
-  top: 20px;
+  left: 0;
   bottom: 0;
   height: 1px;
   width: 100%;
-  /* background-color: #fff; */
+  background-color: #ffffff28;
   transition: opacity 0.6s ease-in-out;
 }
 
@@ -119,6 +118,9 @@
   color: #1a1a1a;
   backdrop-filter: blur(5px);
 }
+.header.scrolled .inner:after {
+  background-color: transparent;
+}
 
 .header.scrolled .gnb li a::before,
 .header.scrolled .gnb li:hover a::before,
@@ -149,6 +151,11 @@
   .header.scrolled .inner,
   .header .inner {
     padding: 0 20px;
+    height: 90px;
+  }
+  .header .inner:after {
+    left: 20px;
+    width: calc(100% - 40px);
   }
 }
 
@@ -310,5 +317,8 @@
 @media (max-width: 767px) {
   .header.scrolled .inner {
     height: 60px;
+  }
+  .header .lang button {
+    font-size: 14px;
   }
 }
